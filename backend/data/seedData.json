@@ -1,0 +1,88 @@
+[
+  {
+    "domain": "database",
+    "tags": ["mongodb", "nosql"],
+    "content": "MongoDB is a NoSQL database with flexible schema, high scalability, and is ideal for unstructured or semi-structured data."
+  },
+  {
+    "domain": "database",
+    "tags": ["postgresql", "sql"],
+    "content": "PostgreSQL is a relational database with strong ACID compliance, structured schema, and excellent support for complex queries."
+  },
+  {
+    "domain": "database",
+    "tags": ["mysql"],
+    "content": "MySQL is a widely used relational database known for speed and simplicity, often used in web applications."
+  },
+
+  {
+    "domain": "frontend",
+    "tags": ["react"],
+    "content": "React is a component-based JavaScript library focused on building reusable UI components with a virtual DOM."
+  },
+  {
+    "domain": "frontend",
+    "tags": ["angular"],
+    "content": "Angular is a full-fledged framework with built-in features like dependency injection, routing, and strong structure for large applications."
+  },
+  {
+    "domain": "frontend",
+    "tags": ["vue"],
+    "content": "Vue.js is a progressive framework that is easy to learn and integrates well into projects, offering reactivity and flexibility."
+  },
+
+  {
+    "domain": "backend",
+    "tags": ["nodejs"],
+    "content": "Node.js is a non-blocking, event-driven runtime ideal for scalable network applications and real-time systems."
+  },
+  {
+    "domain": "backend",
+    "tags": ["springboot"],
+    "content": "Spring Boot is a Java-based framework used for building enterprise-level applications with strong structure and security."
+  },
+  {
+    "domain": "backend",
+    "tags": ["django"],
+    "content": "Django is a Python framework that promotes rapid development and clean design with built-in features like authentication and ORM."
+  },
+
+  {
+    "domain": "caching",
+    "tags": ["redis"],
+    "content": "Redis is an in-memory data store used for caching, session management, and real-time analytics with very fast read/write speeds."
+  },
+
+  {
+    "domain": "devops",
+    "tags": ["docker"],
+    "content": "Docker allows you to containerize applications, ensuring consistency across development, testing, and production environments."
+  },
+  {
+    "domain": "devops",
+    "tags": ["kubernetes"],
+    "content": "Kubernetes is used for container orchestration, enabling automated deployment, scaling, and management of containerized applications."
+  },
+
+  {
+    "domain": "architecture",
+    "tags": ["monolith"],
+    "content": "Monolithic architecture is simple to develop and deploy but becomes harder to scale and maintain as the application grows."
+  },
+  {
+    "domain": "architecture",
+    "tags": ["microservices"],
+    "content": "Microservices architecture breaks applications into small services, improving scalability and flexibility but increasing complexity."
+  },
+
+  {
+    "domain": "api",
+    "tags": ["rest"],
+    "content": "REST APIs use HTTP methods and are simple, scalable, and widely used for communication between systems."
+  },
+  {
+    "domain": "api",
+    "tags": ["graphql"],
+    "content": "GraphQL allows clients to request only the data they need, reducing over-fetching and improving efficiency."
+  }
+]
